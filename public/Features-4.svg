@@ -1,0 +1,28 @@
+<svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_scale)">
+<!-- Left stack of boxes -->
+<rect x="5" y="28" width="8" height="8" fill="#2A2A2A" opacity="0.3"/>
+<rect x="5" y="18" width="8" height="8" fill="#2A2A2A" opacity="0.6"/>
+<rect x="5" y="8" width="8" height="8" fill="#2A2A2A"/>
+
+<!-- Middle stack of boxes (larger) -->
+<rect x="18" y="26" width="10" height="10" fill="#2A2A2A" opacity="0.3"/>
+<rect x="18" y="14" width="10" height="10" fill="#2A2A2A" opacity="0.6"/>
+<rect x="18" y="2" width="10" height="10" fill="#2A2A2A"/>
+
+<!-- Right stack of boxes (largest) -->
+<rect x="32" y="24" width="12" height="12" fill="#2A2A2A" opacity="0.3"/>
+<rect x="32" y="10" width="12" height="12" fill="#2A2A2A" opacity="0.6"/>
+<rect x="32" y="-4" width="12" height="12" fill="#2A2A2A"/>
+
+<!-- Arrow pointing up-right showing growth -->
+<path d="M10 42 L40 12" stroke="#2A2A2A" stroke-width="2" stroke-linecap="round"/>
+<path d="M35 12 L40 12 L40 7" stroke="#2A2A2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="clip0_scale">
+<rect width="50" height="50" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+

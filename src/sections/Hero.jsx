@@ -58,7 +58,7 @@ const Hero = () => {
       <div className="mx-auto mt-12 flex max-w-6xl items-center justify-center px-4 pb-12 sm:mt-16 sm:px-6 lg:px-8">
         <div className="overflow-hidden">
           <img 
-            src="/public/bruno-homepage.webp" 
+            src="/bruno-homepage.webp" 
             alt="Bruno Dashboard Preview" 
             className="h-auto w-full object-cover"
           />

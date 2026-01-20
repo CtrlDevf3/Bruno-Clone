@@ -5,7 +5,7 @@ const EffortlessScale = () => {
         <div className='w-full flex flex-col items-center justify-center gap-12 px-6 py-16 lg:flex-row lg:gap-32 lg:py-24 bg-gray-200'>
             <div className='flex shrink-0 items-center justify-center'>
                 <img
-                    src="/collaborate-main.webp"
+                    src="/scale-main.svg"
                     alt="developer first"
                     className="h-auto w-[280px] sm:w-[320px] lg:w-[450px]"
                 />
